@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ffd6ec 0%, #ffe7fa 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  .container {
+    background: rgba(255,255,255,0.75);
+    padding: 2em 3em;
+    border-radius: 24px;
+    box-shadow: 0 4px 24px #ffd6eccc;
+    text-align: center;
+    min-width: 340px;
+  }
+  
+  h1 {
+    font-family: 'Pacifico', cursive;
+    color: #e17fad;
+    margin-bottom: 0.5em;
+    font-size: 2em;
+    letter-spacing: 2px;
+  }
+  
+  .category-toggle {
+    margin-bottom: 1.5em;
+  }
+  
+  .category-toggle button {
+    background: #ffe7fa;
+    border: none;
+    color: #db6ca2;
+    padding: 0.7em 1.2em;
+    border-radius: 999px;
+    margin: 0 0.3em;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: inherit;
+    transition: background 0.3s, color 0.3s;
+    box-shadow: 0 2px 8px #ffd6ec50;
+  }
+  .category-toggle button.active {
+    background: #e17fad;
+    color: #fff;
+  }
+  
+  .message {
+    min-height: 2.5em;
+    color: #9569a3;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.3em;
+    margin: 1em 0 1.5em 0;
+    transition: opacity 0.25s;
+  }
+  
+  .generate-btn {
+    background: linear-gradient(90deg, #ffaae2, #ffe7fa 70%);
+    border: none;
+    color: #db6ca2;
+    padding: 1em 2.2em;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 1.1em;
+    box-shadow: 0 4px 12px #ffd6eccc;
+    cursor: pointer;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.2s, transform 0.1s;
+  }
+  .generate-btn:hover {
+    background: linear-gradient(90deg, #ffe7fa, #ffaae2 70%);
+    transform: scale(1.03);
+  }
+  
+  /* Heart and sparkle animation styling */
+  .heart, .sparkle {
+    position: absolute;
+    pointer-events: none;
+    font-size: 2em;
+    z-index: 99;
+    animation: floatUp 1.1s forwards;
+  }
+  
+  .heart {
+    color: #ff86ab;
+    text-shadow: 0 0 8px #ffe7fa99;
+  }
+  .sparkle {
+    color: #fff7a8;
+    text-shadow: 0 0 10px #ffe179cc;
+  }
+  
+  @keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1;}
+    80% { opacity: 1;}
+    100% { 
+      transform: translateY(-80px) scale(1.3) rotate(-10deg); 
+      opacity: 0; 
+    }
+  }
+  
